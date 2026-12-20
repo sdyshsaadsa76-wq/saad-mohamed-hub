@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saad mohamed 🎩 | مركز التحميل الرسمي</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            slatebg: '#0f172a',
+            cardbg: '#1e293b',
+            cardborder: '#334155',
+            accentblue: '#2563eb',
+            ytred: '#ef4444',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+    }
+
+    /* Subtle custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #334155;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+
+    /* Smooth fade-in animation for cards and modals */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+
+    @keyframes toastIn {
+      from { opacity: 0; transform: translateY(16px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .animate-toast {
+      animation: toastIn 0.22s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#0f172a] text-[#f8fafc] selection:bg-blue-600 selection:text-white">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 border-b border-[#334155]/80 bg-[#0f172a]/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-lg shadow-md shadow-blue-900/30">
+          🎩
+        </div>
+        <div class="truncate">
+          <span class="block truncate text-sm font-bold text-white sm:text-base">Saad mohamed</span>
+          <span class="block truncate text-[11px] text-slate-400" dir="ltr">@not-saad-mohamed</span>
+        </div>
+      </div>
+
+      <!-- Management Panel Toggle Button -->
+      <button
+        id="openManagerBtn"
+        type="button"
+        class="inline-flex shrink-0 items-center gap-2 rounded-xl border border-[#334155] bg-[#1e293b] px-3.5 py-2 text-xs font-semibold text-slate-100 shadow-sm transition hover:border-blue-500/70 hover:bg-slate-800 active:scale-95 sm:px-4 sm:py-2.5 sm:text-sm"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+        <span>إدارة الملفات والتعديل</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="mx-auto max-w-5xl px-4 py-6 sm:px-6 sm:py-10">
+
+    <!-- 1. Channel Header & Bio Section -->
+    <section class="relative overflow-hidden rounded-3xl border border-[#334155] bg-[#1e293b] p-6 shadow-xl sm:p-8">
+      <!-- Decorative gradient glow -->
+      <div class="pointer-events-none absolute -left-20 -top-20 h-60 w-60 rounded-full bg-blue-600/15 blur-3xl"></div>
+      <div class="pointer-events-none absolute -bottom-24 -right-16 h-60 w-60 rounded-full bg-red-600/10 blur-3xl"></div>
+
+      <div class="relative flex flex-col items-center gap-6 text-center sm:flex-row sm:items-start sm:text-right">
+        <!-- Customizable Avatar Placeholder with Top Hat -->
+        <div class="relative shrink-0">
+          <div class="flex h-24 w-24 items-center justify-center rounded-3xl border-2 border-[#334155] bg-gradient-to-br from-slate-800 via-slate-900 to-blue-950 shadow-lg sm:h-28 sm:w-28">
+            <div class="flex flex-col items-center justify-center">
+              <span class="text-4xl sm:text-5xl leading-none drop-shadow">🎩</span>
+              <span class="mt-1 text-xs font-extrabold tracking-widest text-blue-300">SM</span>
+            </div>
+          </div>
+          <span class="absolute -bottom-1.5 -left-1.5 inline-flex items-center gap-1 rounded-full border border-[#334155] bg-[#0f172a] px-2.5 py-0.5 text-[11px] font-semibold text-emerald-400 shadow">
+            <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+            رسمي
+          </span>
+        </div>
+
+        <!-- Channel Details -->
+        <div class="flex-1">
+          <div class="flex flex-col items-center gap-1 sm:flex-row sm:items-baseline sm:gap-3">
+            <h1 class="text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+              Saad mohamed 🎩
+            </h1>
+            <span class="rounded-lg border border-[#334155] bg-[#0f172a]/70 px-2.5 py-0.5 text-xs font-medium text-slate-300" dir="ltr">
+              @not-saad-mohamed
+            </span>
+          </div>
+
+          <p id="channelBioDisplay" class="mt-3 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
+            هلا والله! هذا الموقع الرسمي لقناة Saad mohamed 🎩، جمعت لك هنا كل روابط التنزيل والأدوات والمودات والملفات اللي أشرحها أو أستخدمها في مقاطعي. اختر القسم اللي تبيه وحمّل مباشرة!
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="mt-5 flex flex-wrap items-center justify-center gap-3 sm:justify-start">
+            <a
+              href="https://youtube.com/@not-saad-mohamed?si=2DRiQEQ2hz4k8Z1N"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 rounded-xl bg-[#ef4444] px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-red-900/25 transition hover:bg-red-600 active:scale-95"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 fill-current" viewBox="0 0 24 24">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              <span>زيارة قناتي في يوتيوب</span>
+            </a>
+
+            <div class="inline-flex items-center gap-2 rounded-xl border border-[#334155] bg-[#0f172a]/70 px-4 py-2.5 text-xs font-semibold text-slate-300 sm:text-sm">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              <span>عدد الملفات: <strong id="totalFilesCount" class="text-white">0</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Downloads Section -->
+    <section class="mt-8">
+      <!-- Section Heading + Search Bar -->
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-white sm:text-2xl">مركز التحميل والروابط</h2>
+          <p class="mt-0.5 text-xs text-slate-400 sm:text-sm">ابحث باسم الملف أو صفّ حسب القسم للوصول السريع</p>
+        </div>
+
+        <!-- Real-time Search Input -->
+        <div class="relative w-full sm:w-80">
+          <svg xmlns="http://www.w3.org/2000/svg" class="pointer-events-none absolute right-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+          </svg>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="ابحث عن ملف أو أداة..."
+            class="w-full rounded-xl border border-[#334155] bg-[#1e293b] py-2.5 pr-10 pl-4 text-sm text-white placeholder-slate-400 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20"
+          />
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div id="categoryPills" class="mt-5 flex flex-wrap items-center gap-2">
+        <!-- Pills rendered dynamically by JS -->
+      </div>
+
+      <!-- Downloads Grid -->
+      <div id="downloadsGrid" class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+        <!-- Download cards rendered dynamically by JS -->
+      </div>
+
+      <!-- Empty State -->
+      <div id="emptyState" class="mt-6 hidden rounded-2xl border border-dashed border-[#334155] bg-[#1e293b]/50 p-10 text-center">
+        <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-800 text-2xl">
+          🔍
+        </div>
+        <h3 class="text-base font-bold text-white">لا توجد ملفات مطابقة</h3>
+        <p class="mt-1 text-sm text-slate-400">جرّب البحث بكلمة أخرى أو اختر تصنيف "الكل"، أو أضف ملفًا جديدًا من لوحة التحكم.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-12 border-t border-[#334155]/70 py-6 text-center text-xs text-slate-400 sm:text-sm">
+    <p>© <span id="currentYear">2026</span> قناة <strong class="text-slate-200">Saad mohamed 🎩</strong> — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <!-- 3. Built-in Easy Management Modal ("لوحة التحكم / إضافة ملفات") -->
+  <div id="managerModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/75 p-3 backdrop-blur-sm sm:p-6">
+    <div class="animate-fade-in flex max-h-[92vh] w-full max-w-3xl flex-col overflow-hidden rounded-3xl border border-[#334155] bg-[#1e293b] shadow-2xl">
+
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between border-b border-[#334155] px-5 py-4 sm:px-6">
+        <div class="flex items-center gap-2.5">
+          <div class="flex h-9 w-9 items-center justify-center rounded-xl bg-blue-600/20 text-blue-400">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4" />
+            </svg>
+          </div>
+          <div>
+            <h2 class="text-base font-bold text-white sm:text-lg">لوحة التحكم — إدارة الملفات والتعديل</h2>
+            <p class="text-xs text-slate-400">أضف أو عدّل روابط التنزيل ونبذة القناة بسهولة بدون كود</p>
+          </div>
+        </div>
+
+        <button
+          id="closeManagerBtn"
+          type="button"
+          class="rounded-xl border border-[#334155] bg-[#0f172a] p-2 text-slate-400 transition hover:bg-slate-800 hover:text-white"
+          aria-label="إغلاق"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Modal Scrollable Body -->
+      <div class="flex-1 overflow-y-auto px-5 py-5 sm:px-6 space-y-6">
+
+        <!-- Helpful Storage Note -->
+        <div class="flex items-start gap-3 rounded-2xl border border-blue-500/30 bg-blue-950/30 p-3.5 text-xs leading-relaxed text-blue-200 sm:text-sm">
+          <svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-5 w-5 shrink-0 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M12 2a10 10 0 100 20 10 10 0 000-20z" />
+          </svg>
+          <div>
+            <strong class="text-white">ملاحظة مهمة:</strong> التعديلات والروابط التي تضيفها هنا تُحفظ تلقائيًا داخل متصفحك وعلى جهازك فقط. إذا أردت مشاركة نفس النسخة المحدّثة أو الاحتفاظ بنسخة احتياطية، استخدم زر <strong>"تصدير / نسخ البيانات"</strong> بالأسفل.
+          </div>
+        </div>
+
+        <!-- Edit Channel Bio Form -->
+        <div class="rounded-2xl border border-[#334155] bg-[#0f172a]/70 p-4">
+          <h3 class="mb-2.5 text-sm font-bold text-white">تعديل نبذة القناة (تعريف عن نفسي)</h3>
+          <textarea
+            id="bioInput"
+            rows="3"
+            class="w-full rounded-xl border border-[#334155] bg-[#1e293b] p-3 text-sm text-white placeholder-slate-400 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-500/20"
+            placeholder="اكتب نبذة قصيرة عن قناتك..."
+          ></textarea>
+          <div class="mt-3 flex justify-end">
+            <button
+              id="saveBioBtn"
+              type="button"
+              class="rounded-xl bg-emerald-600 px-4 py-2 text-xs font-bold text-white transition hover:bg-emerald-500 active:scale-95 sm:text-sm"
+            >
+              حفظ النبذة
+            </button>
+          </div>
+        </div>
+
+        <!-- Add / Edit Download Item Form -->
+        <div class="rounded-2xl border border-[#334155] bg-[#0f172a]/70 p-4">
+          <div class="mb-3 flex items-center justify-between">
+            <h3 id="itemFormTitle" class="text-sm font-bold text-white">إضافة ملف / رابط تنزيل جديد</h3>
+            <button
+              id="cancelEditBtn"
+              type="button"
+              class="hidden rounded-lg px-2.5 py-1 text-xs font-semibold text-amber-400 hover:bg-amber-400/10"
+            >
+              إلغاء التعديل
+            </button>
+          </div>
+
+          <form id="itemForm" class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <input type="hidden" id="editItemId" value="" />
+
+            <div>
+              <label class="mb-1 block text-xs font-semibold text-slate-300">اسم الملف / الأداة *</label>
+              <input
+                id="itemTitle"
+                type="text"
+                required
+                placeholder="مثال: حزمة أدوات الشرح"
+                class="w-full rounded-xl border border-[#334155] bg-[#1e293b] px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none focus:border-blue-500"
+              />
+            </div>
+
+            <div>
+              <label class="mb-1 block text-xs font-semibold text-slate-300">القسم (التصنيف) *</label>
+              <select
+                id="itemCategory"
+                class="w-full rounded-xl border border-[#334155] bg-[#1e293b] px-3.5 py-2.5 text-sm text-white outline-none focus:border-blue-500"
+              >
+                <option value="ألعاب وروبلوكس">ألعاب وروبلوكس</option>
+                <option value="ماين كرافت">ماين كرافت</option>
+                <option value="شروحات وأدوات">شروحات وأدوات</option>
+              </select>
+            </div>
+
+            <div class="sm:col-span-2">
+              <label class="mb-1 block text-xs font-semibold text-slate-300">وصف مختصر *</label>
+              <input
+                id="itemDesc"
+                type="text"
+                required
+                placeholder="مثال: ملف جاهز للتحميل المباشر ومجرب على الجوال والكمبيوتر"
+                class="w-full rounded-xl border border-[#334155] bg-[#1e293b] px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none focus:border-blue-500"
+              />
+            </div>
+
+            <div>
+              <label class="mb-1 block text-xs font-semibold text-slate-300">الإصدار أو التاريخ</label>
+              <input
+                id="itemVersion"
+                type="text"
+                placeholder="مثال: v1.0 • 2026"
+                class="w-full rounded-xl border border-[#334155] bg-[#1e293b] px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none focus:border-blue-500"
+              />
+            </div>
+
+            <div>
+              <label class="mb-1 block text-xs font-semibold text-slate-300">رابط التنزيل المباشر *</label>
+              <input
+                id="itemUrl"
+                type="url"
+                required
+                dir="ltr"
+                placeholder="https://drive.google.com/..."
+                class="w-full rounded-xl border border-[#334155] bg-[#1e293b] px-3.5 py-2.5 text-sm text-white placeholder-slate-400 outline-none focus:border-blue-500"
+              />
+            </div>
+
+            <div class="sm:col-span-2 mt-1 flex flex-wrap justify-end gap-2">
+              <button
+                id="submitItemBtn"
+                type="submit"
+                class="inline-flex items-center gap-2 rounded-xl bg-[#2563eb] px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-blue-900/25 transition hover:bg-blue-700 active:scale-95"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                </svg>
+                <span id="submitItemText">إضافة الملف للموقع</span>
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Existing Items List for Quick Edit / Delete -->
+        <div>
+          <h3 class="mb-3 text-sm font-bold text-white">الملفات الحالية (<span id="managerItemsCount">0</span>)</h3>
+          <div id="managerItemsList" class="space-y-2.5">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Footer: Export / Copy Data -->
+      <div class="flex flex-wrap items-center justify-between gap-3 border-t border-[#334155] bg-[#0f172a]/70 px-5 py-3.5 sm:px-6">
+        <button
+          id="exportDataBtn"
+          type="button"
+          class="inline-flex items-center gap-2 rounded-xl border border-[#334155] bg-[#1e293b] px-4 py-2 text-xs font-bold text-slate-100 transition hover:border-blue-500 hover:bg-slate-800 active:scale-95 sm:text-sm"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+          </svg>
+          <span>تصدير / نسخ البيانات</span>
+        </button>
+
+        <button
+          id="doneManagerBtn"
+          type="button"
+          class="rounded-xl bg-slate-700 px-5 py-2 text-xs font-bold text-white transition hover:bg-slate-600 sm:text-sm"
+        >
+          تم
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toastContainer" class="pointer-events-none fixed bottom-5 left-1/2 z-[60] flex -translate-x-1/2 flex-col items-center gap-2 px-4 w-full max-w-sm"></div>
+
+  <!-- Application Logic -->
+  <script>
+    (function () {
+      const STORAGE_KEY = 'saad_mohamed_hub_data_v1';
+
+      const CATEGORIES = [
+        'الكل',
+        'ألعاب وروبلوكس',
+        'ماين كرافت',
+        'شروحات وأدوات'
+      ];
+
+      const DEFAULT_DATA = {
+        bio: 'هلا والله! هذا الموقع الرسمي لقناة Saad mohamed 🎩، جمعت لك هنا كل روابط التنزيل والأدوات والمودات والملفات اللي أشرحها أو أستخدمها في مقاطعي. اختر القسم اللي تبيه وحمّل مباشرة!',
+        items: [
+          {
+            id: 'item-1',
+            title: 'حزمة أدوات وملفات الشرح الأول',
+            description: 'ملفات مساعدة وإعدادات جاهزة تم استخدامها في الفيديو الأخير.',
+            version: 'v1.0 • 2026',
+            category: 'شروحات وأدوات',
+            url: 'https://youtube.com/@not-saad-mohamed?si=2DRiQEQ2hz4k8Z1N'
+          },
+          {
+            id: 'item-2',
+            title: 'مود وإضافات ماين كرافت المختارة',
+            description: 'تجميعة مودات خفيفة لتحسين الأداء والشكل داخل اللعبة.',
+            version: 'v2.1 • محدث',
+            category: 'ماين كرافت',
+            url: 'https://youtube.com/@not-saad-mohamed?si=2DRiQEQ2hz4k8Z1N'
+          },
+          {
+            id: 'item-3',
+            title: 'أدوات وروابط روبلوكس المهمة',
+            description: 'مجموعة روابط وأفكار للمابات والتصميم داخل روبلوكس.',
+            version: 'إصدار جديد',
+            category: 'ألعاب وروبلوكس',
+            url: 'https://youtube.com/@not-saad-mohamed?si=2DRiQEQ2hz4k8Z1N'
+          }
+        ]
+      };
+
+      // State
+      let state = loadData();
+      let activeCategory = 'الكل';
+      let searchQuery = '';
+      let pendingDeleteId = null;
+
+      // DOM Elements
+      const channelBioDisplay = document.getElementById('channelBioDisplay');
+      const totalFilesCount = document.getElementById('totalFilesCount');
+      const searchInput = document.getElementById('searchInput');
+      const categoryPills = document.getElementById('categoryPills');
+      const downloadsGrid = document.getElementById('downloadsGrid');
+      const emptyState = document.getElementById('emptyState');
+
+      const managerModal = document.getElementById('managerModal');
+      const openManagerBtn = document.getElementById('openManagerBtn');
+      const closeManagerBtn = document.getElementById('closeManagerBtn');
+      const doneManagerBtn = document.getElementById('doneManagerBtn');
+
+      const bioInput = document.getElementById('bioInput');
+      const saveBioBtn = document.getElementById('saveBioBtn');
+
+      const itemForm = document.getElementById('itemForm');
+      const itemFormTitle = document.getElementById('itemFormTitle');
+      const cancelEditBtn = document.getElementById('cancelEditBtn');
+      const editItemId = document.getElementById('editItemId');
+      const itemTitle = document.getElementById('itemTitle');
+      const itemCategory = document.getElementById('itemCategory');
+      const itemDesc = document.getElementById('itemDesc');
+      const itemVersion = document.getElementById('itemVersion');
+      const itemUrl = document.getElementById('itemUrl');
+      const submitItemText = document.getElementById('submitItemText');
+
+      const managerItemsCount = document.getElementById('managerItemsCount');
+      const managerItemsList = document.getElementById('managerItemsList');
+      const exportDataBtn = document.getElementById('exportDataBtn');
+      const toastContainer = document.getElementById('toastContainer');
+      const currentYear = document.getElementById('currentYear');
+
+      if (currentYear) {
+        currentYear.textContent = new Date().getFullYear();
+      }
+
+      // Load from localStorage safely
+      function loadData() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return structuredCloneSafe(DEFAULT_DATA);
+          const parsed = JSON.parse(raw);
+          if (!parsed || !Array.isArray(parsed.items)) return structuredCloneSafe(DEFAULT_DATA);
+          return {
+            bio: typeof parsed.bio === 'string' ? parsed.bio : DEFAULT_DATA.bio,
+            items: parsed.items
+          };
+        } catch (err) {
+          return structuredCloneSafe(DEFAULT_DATA);
+        }
+      }
+
+      function saveData() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (err) {
+          showToast('تعذر الحفظ في المتصفح', 'error');
+        }
+      }
+
+      function structuredCloneSafe(obj) {
+        return JSON.parse(JSON.stringify(obj));
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#039;');
+      }
+
+      function getCategoryBadgeClasses(category) {
+        switch (category) {
+          case 'ألعاب وروبلوكس':
+            return 'bg-purple-500/15 text-purple-300 border-purple-500/30';
+          case 'ماين كرافت':
+            return 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30';
+          default:
+            return 'bg-blue-500/15 text-blue-300 border-blue-500/30';
+        }
+      }
+
+      // Toast Notification Helper
+      function showToast(message, type = 'success') {
+        const toast = document.createElement('div');
+        const bgClass =
+          type === 'error'
+            ? 'border-red-500/50 bg-red-950/90 text-red-100'
+            : type === 'info'
+            ? 'border-blue-500/50 bg-blue-950/90 text-blue-100'
+            : 'border-emerald-500/50 bg-emerald-950/90 text-emerald-100';
+
+        toast.className = `animate-toast pointer-events-auto flex items-center gap-2 rounded-2xl border px-4 py-2.5 text-sm font-semibold shadow-xl backdrop-blur ${bgClass}`;
+        toast.textContent = message;
+        toastContainer.appendChild(toast);
+
+        setTimeout(() => {
+          toast.style.opacity = '0';
+          toast.style.transition = 'opacity 0.25s ease';
+          setTimeout(() => toast.remove(), 250);
+        }, 2800);
+      }
+
+      // Render Category Pills
+      function renderCategories() {
+        categoryPills.innerHTML = '';
+        CATEGORIES.forEach((cat) => {
+          const isActive = activeCategory === cat;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = cat;
+          btn.className = isActive
+            ? 'rounded-full bg-[#2563eb] px-4 py-2 text-xs font-bold text-white shadow-md shadow-blue-900/30 transition sm:text-sm'
+            : 'rounded-full border border-[#334155] bg-[#1e293b] px-4 py-2 text-xs font-semibold text-slate-300 transition hover:border-slate-500 hover:text-white sm:text-sm';
+          btn.addEventListener('click', () => {
+            activeCategory = cat;
+            renderCategories();
+            renderDownloads();
+          });
+          categoryPills.appendChild(btn);
+        });
+      }
+
+      // Render Downloads Grid
+      function renderDownloads() {
+        channelBioDisplay.textContent = state.bio;
+        totalFilesCount.textContent = state.items.length;
+
+        const q = searchQuery.trim().toLowerCase();
+        const filtered = state.items.filter((item) => {
+          const matchesCat = activeCategory === 'الكل' || item.category === activeCategory;
+          const matchesSearch =
+            !q ||
+            item.title.toLowerCase().includes(q) ||
+            item.description.toLowerCase().includes(q) ||
+            (item.version || '').toLowerCase().includes(q);
+          return matchesCat && matchesSearch;
+        });
+
+        downloadsGrid.innerHTML = '';
+
+        if (filtered.length === 0) {
+          emptyState.classList.remove('hidden');
+          return;
+        }
+        emptyState.classList.add('hidden');
+
+        filtered.forEach((item) => {
+          const card = document.createElement('article');
+          card.className =
+            'animate-fade-in flex flex-col justify-between gap-4 rounded-2xl border border-[#334155] bg-[#1e293b] p-5 shadow-md transition hover:border-blue-500/50 hover:shadow-lg';
+
+          const badgeClass = getCategoryBadgeClasses(item.category);
+          const safeUrl = escapeHtml(item.url);
+
+          card.innerHTML = `
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="inline-flex items-center rounded-lg border px-2.5 py-0.5 text-[11px] font-bold ${badgeClass}">
+                  ${escapeHtml(item.category)}
+                </span>
+                ${
+                  item.version
+                    ? `<span class="text-[11px] font-medium text-slate-400">${escapeHtml(item.version)}</span>`
+                    : ''
+                }
+              </div>
+              <h3 class="mt-3 text-lg font-bold text-white leading-snug">${escapeHtml(item.title)}</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-slate-300">${escapeHtml(item.description)}</p>
+            </div>
+
+            <div class="flex items-center justify-between gap-3 pt-2 border-t border-[#334155]/70">
+              <a
+                href="${safeUrl}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#2563eb] px-4 py-2.5 text-sm font-bold text-white shadow-md shadow-blue-900/25 transition hover:bg-blue-700 active:scale-95"
+              >
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+                <span>تنزيل</span>
+              </a>
+            </div>
+          `;
+          downloadsGrid.appendChild(card);
+        });
+      }
+
+      // Render Manager Panel Items List
+      function renderManagerList() {
+        managerItemsCount.textContent = state.items.length;
+        managerItemsList.innerHTML = '';
+
+        if (state.items.length === 0) {
+          managerItemsList.innerHTML = `
+            <div class="rounded-xl border border-dashed border-[#334155] p-4 text-center text-xs text-slate-400">
+              لا توجد ملفات مضافة حاليًا. استخدم النموذج أعلاه لإضافة أول رابط!
+            </div>
+          `;
+          return;
+        }
+
+        state.items.forEach((item) => {
+          const row = document.createElement('div');
+          row.className =
+            'flex flex-col gap-3 rounded-2xl border border-[#334155] bg-[#0f172a]/70 p-3.5 sm:flex-row sm:items-center sm:justify-between';
+
+          const isConfirmingDelete = pendingDeleteId === item.id;
+
+          row.innerHTML = `
+            <div class="min-w-0 flex-1">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="truncate text-sm font-bold text-white">${escapeHtml(item.title)}</span>
+                <span class="rounded-md border border-[#334155] bg-[#1e293b] px-2 py-0.5 text-[10px] font-semibold text-slate-300">
+                  ${escapeHtml(item.category)}
+                </span>
+              </div>
+              <p class="mt-0.5 truncate text-xs text-slate-400" dir="ltr">${escapeHtml(item.url)}</p>
+            </div>
+
+            <div class="flex shrink-0 items-center gap-2">
+              <button
+                type="button"
+                data-action="edit"
+                data-id="${escapeHtml(item.id)}"
+                class="rounded-xl border border-[#334155] bg-[#1e293b] px-3 py-1.5 text-xs font-semibold text-blue-300 transition hover:border-blue-500 hover:text-white"
+              >
+                تعديل
+              </button>
+              ${
+                isConfirmingDelete
+                  ? `
+                    <button
+                      type="button"
+                      data-action="confirm-delete"
+                      data-id="${escapeHtml(item.id)}"
+                      class="rounded-xl bg-[#ef4444] px-3 py-1.5 text-xs font-bold text-white transition hover:bg-red-600"
+                    >
+                      تأكيد الحذف
+                    </button>
+                    <button
+                      type="button"
+                      data-action="cancel-delete"
+                      class="rounded-xl border border-[#334155] px-2.5 py-1.5 text-xs font-semibold text-slate-300 hover:bg-slate-800"
+                    >
+                      إلغاء
+                    </button>
+                  `
+                  : `
+                    <button
+                      type="button"
+                      data-action="delete"
+                      data-id="${escapeHtml(item.id)}"
+                      class="rounded-xl border border-red-500/30 bg-red-500/10 px-3 py-1.5 text-xs font-semibold text-red-300 transition hover:bg-red-500/20"
+                    >
+                      حذف
+                    </button>
+                  `
+              }
+            </div>
+          `;
+          managerItemsList.appendChild(row);
+        });
+      }
+
+      // Open / Close Manager Modal
+      function openManager() {
+        bioInput.value = state.bio;
+        pendingDeleteId = null;
+        renderManagerList();
+        managerModal.classList.remove('hidden');
+        managerModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeManager() {
+        managerModal.classList.add('hidden');
+        managerModal.classList.remove('flex');
+        document.body.style.overflow = '';
+        resetForm();
+        pendingDeleteId = null;
+      }
+
+      function resetForm() {
+        editItemId.value = '';
+        itemForm.reset();
+        itemFormTitle.textContent = 'إضافة ملف / رابط تنزيل جديد';
+        submitItemText.textContent = 'إضافة الملف للموقع';
+        cancelEditBtn.classList.add('hidden');
+      }
+
+      // Event Listeners
+      openManagerBtn.addEventListener('click', openManager);
+      closeManagerBtn.addEventListener('click', closeManager);
+      doneManagerBtn.addEventListener('click', closeManager);
+
+      // Close modal on backdrop click
+      managerModal.addEventListener('click', (e) => {
+        if (e.target === managerModal) closeManager();
+      });
+
+      // Search input
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        renderDownloads();
+      });
+
+      // Save Bio
+      saveBioBtn.addEventListener('click', () => {
+        const newBio = bioInput.value.trim();
+        if (!newBio) {
+          showToast('الرجاء كتابة نبذة غير فارغة', 'error');
+          return;
+        }
+        state.bio = newBio;
+        saveData();
+        renderDownloads();
+        showToast('تم حفظ نبذة القناة بنجاح ✅');
+      });
+
+      // Add / Update Item Form
+      itemForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = itemTitle.value.trim();
+        const category = itemCategory.value;
+        const description = itemDesc.value.trim();
+        const version = itemVersion.value.trim();
+        const url = itemUrl.value.trim();
+
+        if (!title || !description || !url) {
+          showToast('الرجاء تعبئة جميع الحقول المطلوبة', 'error');
+          return;
+        }
+
+        const editingId = editItemId.value;
+        if (editingId) {
+          const idx = state.items.findIndex((x) => x.id === editingId);
+          if (idx !== -1) {
+            state.items[idx] = { id: editingId, title, category, description, version, url };
+            showToast('تم تحديث بيانات الملف بنجاح ✏️');
+          }
+        } else {
+          const newItem = {
+            id: 'item-' + Date.now(),
+            title,
+            category,
+            description,
+            version,
+            url
+          };
+          state.items.unshift(newItem);
+          showToast('تمت إضافة الملف الجديد بنجاح 🎉');
+        }
+
+        saveData();
+        renderDownloads();
+        renderManagerList();
+        resetForm();
+      });
+
+      cancelEditBtn.addEventListener('click', resetForm);
+
+      // Manager List Actions (Event Delegation)
+      managerItemsList.addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-action]');
+        if (!btn) return;
+        const action = btn.dataset.action;
+        const id = btn.dataset.id;
+
+        if (action === 'edit') {
+          const found = state.items.find((x) => x.id === id);
+          if (!found) return;
+          editItemId.value = found.id;
+          itemTitle.value = found.title;
+          itemCategory.value = found.category;
+          itemDesc.value = found.description;
+          itemVersion.value = found.version || '';
+          itemUrl.value = found.url;
+          itemFormTitle.textContent = 'تعديل بيانات الملف';
+          submitItemText.textContent = 'حفظ التعديلات';
+          cancelEditBtn.classList.remove('hidden');
+          itemTitle.focus();
+        } else if (action === 'delete') {
+          pendingDeleteId = id;
+          renderManagerList();
+        } else if (action === 'cancel-delete') {
+          pendingDeleteId = null;
+          renderManagerList();
+        } else if (action === 'confirm-delete') {
+          state.items = state.items.filter((x) => x.id !== id);
+          pendingDeleteId = null;
+          if (editItemId.value === id) resetForm();
+          saveData();
+          renderDownloads();
+          renderManagerList();
+          showToast('تم حذف الملف', 'info');
+        }
+      });
+
+      // Export / Copy Data using execCommand('copy') for broad iframe compatibility
+      exportDataBtn.addEventListener('click', () => {
+        const jsonText = JSON.stringify(state, null, 2);
+        const tempTextarea = document.createElement('textarea');
+        tempTextarea.value = jsonText;
+        tempTextarea.style.position = 'fixed';
+        tempTextarea.style.opacity = '0';
+        document.body.appendChild(tempTextarea);
+        tempTextarea.select();
+
+        try {
+          const copied = document.execCommand('copy');
+          if (copied) {
+            showToast('تم نسخ جميع البيانات كنسخة احتياطية 📋');
+          } else {
+            showToast('تعذر النسخ التلقائي', 'error');
+          }
+        } catch (err) {
+          showToast('تعذر النسخ التلقائي', 'error');
+        } finally {
+          document.body.removeChild(tempTextarea);
+        }
+      });
+
+      // Initial Render
+      renderCategories();
+      renderDownloads();
+    })();
+  </script>
+</body>
+</html>
